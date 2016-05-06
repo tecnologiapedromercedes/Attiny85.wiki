@@ -4,7 +4,7 @@
   Blink
   Turns on an LED on for one second, then off for one second, repeatedly. 
   This example code is in the public domain.
- */ 
+ 
 int led0 = 0;   // Corresponde al pin0 (terminal 5) del attyny85  
 int led1 = 1;   // Corresponde al pin1 (terminal 6) del attyny85  
 int led2 = 2;   // Corresponde al pin2 (terminal 7) del attyny85
@@ -34,3 +34,4 @@ void loop() {
   digitalWrite(led4, LOW);    // turn the LED off by making the voltage LOW
   delay(50);               // wait for a second
 }
+*/
